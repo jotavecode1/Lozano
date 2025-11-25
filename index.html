@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posto Lozano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo">POSTO <span class="highlight">LOZANO</span></a>
+      <ul class="nav-links">
+        <li><a href="#hero">Início</a></li>
+        <li><a href="#services">Serviços</a></li>
+        <li><a href="#truckers">Caminhoneiro</a></li>
+        <li><a href="#calculator">Calculadora</a></li>
+        <li><a href="#drinks">Bebidas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="img/main.png" alt="Posto Lozano">
+    </div>
+  </section>
+
+  <!-- Truckers Section -->
+  <section id="truckers">
+    <div class="container">
+      <div class="truckers-content">
+        <h2>Parceiro do Caminhoneiro</h2>
+        <p>No Posto Lozano, entendemos a vida na estrada. Oferecemos condições especiais para frotistas e caminhoneiros.
+        </p>
+        <ul class="benefits-list">
+          <li>✅ Posto e Conveniência 24h</li>
+          <li>✅ Troca de Óleo Especializada</li>
+          <li>✅ Auto Peças</li>
+          <li>✅ Descontos acima de 150L</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator Section -->
+  <section id="calculator">
+    <div class="container">
+      <h2>Calculadora de Abastecimento</h2>
+      <p class="subtitle">Planeje seu gasto com nossos melhores preços.</p>
+
+      <div class="calculator-card">
+        <div class="input-group">
+          <label for="fuel-type">Tipo de Combustível</label>
+          <select id="fuel-type">
+            <option value="gasolina">Gasolina Comum</option>
+            <option value="gasolina-aditivada">Gasolina Aditivada</option>
+            <option value="alcool">Álcool (Etanol)</option>
+            <option value="diesel-comum">Diesel Comum</option>
+            <option value="diesel-s10">Diesel S10</option>
+          </select>
+        </div>
+
+        <div class="input-group" id="payment-group">
+          <label for="payment-method">Forma de Pagamento</label>
+          <select id="payment-method">
+            <option value="card">Cartão de Débito/Crédito</option>
+            <option value="cash">Dinheiro/PIX</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="liters">Quantidade (Litros)</label>
+          <input type="number" id="liters" placeholder="Ex: 20" min="1">
+        </div>
+
+        <div class="result-group">
+          <span>Total a Pagar:</span>
+          <div id="total-price">R$ 0,00</div>
+          <div id="price-per-liter" style="font-size: 0.9rem; color: #666; margin-top: 5px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drinks Section -->
+  <section id="drinks">
+    <div class="container">
+      <div class="pitstop-header">
+        <img src="img/pitstop-hero1.png" alt="Pit Stop Bebidas">
+      </div>
+
+      <div class="carousel-container">
+        <button class="carousel-btn prev" id="prevBtn">&#10094;</button>
+        <div class="carousel-track-container">
+          <ul class="carousel-track">
+            <li class="carousel-item">
+              <img src="img/bebidas/cerveja-antartica.png" alt="Bebida 1">
+              <p>Antartica</p>
+              <span>A Boa</span>
+            </li>
+            <li class="carousel-item">
+              <img src="img/bebidas/cerveja-bud.png" alt="Bebida 2">
+              <p>Budweiser</p>
+              <span>A Rainha</span>
+            </li>
+            <li class="carousel-item">
+              <img src="img/bebidas/cerveja-original.png" alt="Bebida 3">
+              <p>Original</p>
+              <span>A Queridinha</span>
+            </li>
+            <li class="carousel-item">
+              <img src="img/bebidas/cerveja-stella.png" alt="Bebida 4">
+              <p>Stella</p>
+              <span>A Verdinha</span>
+            </li>
+
+          </ul>
+        </div>
+        <button class="carousel-btn next" id="nextBtn">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Auto Peças Section -->
+  <section id="auto-pecas">
+    <div class="container">
+      <div class="section-header">
+        <h2>Auto Peças Lozano</h2>
+        <p>Tudo o que seu carro precisa para seguir viagem com segurança.</p>
+      </div>
+
+      <div class="auto-pecas-grid">
+        <!-- Item 1 -->
+        <div class="auto-pecas-item">
+          <div class="tag-promo">Promoção</div>
+          <img src="img/auto-pecas/oleo-20l.png" alt="Óleo 20L">
+          <h3>Óleo 20 Litros</h3>
+          <p class="price">Consulte</p>
+          <a href="auto_pecas.html" class="btn-link">Ver Detalhes</a>
+        </div>
+        <!-- Item 2 -->
+        <div class="auto-pecas-item">
+          <img src="img/auto-pecas/filtro-oleo.png" alt="Filtros">
+          <h3>Filtros de Óleo</h3>
+          <p class="price">A partir de R$ 29,90</p>
+          <a href="auto_pecas.html" class="btn-link">Ver Detalhes</a>
+        </div>
+        <!-- Item 3 -->
+        <div class="auto-pecas-item">
+          <img src="img/auto-pecas/aditivo.png" alt="Aditivos">
+          <h3>Aditivos</h3>
+          <p class="price">A partir de R$ 15,90</p>
+          <a href="auto_pecas.html" class="btn-link">Ver Detalhes</a>
+        </div>
+        <!-- Item 4 -->
+        <div class="auto-pecas-item">
+          <img src="img/auto-pecas/palheta.png" alt="Acessórios">
+          <h3>Acessórios</h3>
+          <p class="price">Diversos</p>
+          <a href="auto_pecas.html" class="btn-link">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <div class="action-container">
+        <a href="auto_pecas.html" class="btn-primary">Ver Catálogo Completo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Posto Lozano. Todos os direitos reservados.</p>
+      <p>Av. Bartolomeu Ortiz Oliver, 1500, Santo Anastácio - SP</p>
+      <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.7;">Criado por Aurion Solutions</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

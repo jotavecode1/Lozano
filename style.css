@@ -8,6 +8,7 @@
     --bg-white: #ffffff;
     --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     --radius: 16px;
+    --black: #000000f4;
 }
 
 * {
@@ -469,3 +470,4 @@ footer {
     background-color: var(--dark-blue);
     transform: translateY(-2px);
 }
+
